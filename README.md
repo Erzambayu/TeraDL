@@ -160,3 +160,17 @@ Proyek ini bersifat open source dan tersedia untuk digunakan sesuai dengan keten
 ## 🙏 Kontribusi
 
 Kontribusi selalu diterima! Jika Anda ingin berkontribusi, silakan buat pull request atau buka issue untuk diskusi fitur baru atau perbaikan bug.
+
+<!-- educational-use-disclaimer -->
+---
+
+## ⚠️ Disclaimer / Penafian
+
+**Untuk tujuan pendidikan, pembelajaran, dan riset keamanan yang sah.** / *For educational and authorized security research purposes only.*
+
+Proyek ini adalah alat pengunduh. Unduh **hanya** konten yang kamu miliki haknya atau yang diizinkan pemiliknya. Hormati hak cipta dan Ketentuan Layanan platform sumber.
+
+- Penulis tidak bertanggung jawab atas penyalahgunaan, kerusakan, atau pelanggaran hukum yang dilakukan pengguna. Seluruh tanggung jawab penggunaan berada pada pengguna.
+- Perangkat lunak disediakan **"sebagaimana adanya" (as-is)**, tanpa jaminan apa pun, tersurat maupun tersirat.
+- Dengan menggunakan proyek ini, kamu setuju mematuhi hukum yang berlaku serta Ketentuan Layanan platform terkait.
+- Pemilik hak cipta yang keberatan atas konten di repositori ini dapat menghubungi pemilik akun GitHub untuk penghapusan.
